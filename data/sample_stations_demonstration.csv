@@ -1,0 +1,10 @@
+name,operator,area,address,lat,lng,connectors,maxPowerKw,source_label
+Mall of Travancore — Zeon Hub,Zeon Charging,Chakka / NH66 Bypass,"Ground Floor Parking, Chakka Bypass, Thiruvananthapuram 695024",8.4995,76.9125,CCS2,120,Public directory reference
+KSEB Vydyuthi Bhavanam,KSEB / chargeMOD,Pattom / Pottakkuzhi,"Pattom–Pottakkuzhi Rd, Vrindavan Gardens, Thiruvananthapuram 695004",8.5162,76.9388,CCS2|Type 2,60,Public directory reference
+KSEB Palayam — Senate House,KSEB / chargeMOD,Palayam,"Opposite Legislative Assembly Entrance, Palayam, Thiruvananthapuram 695033",8.5048,76.9502,CCS2|Type 2,30,Public directory reference
+BN_B EV Fast Charging — Poojapura,Zeon Charging,Poojapura,"Kamaladev Towers, Mudavanmugal Junction, Poojapura, Thiruvananthapuram 695012",8.4922,76.9735,CCS2,60,Public directory reference
+Trivandrum Motors — Tata Power,Tata Power EZ Charge,Enchakkal / Bypass,"Enchakkal–Kovalam Bypass Rd, Poonthura, Thiruvananthapuram 695009",8.4586,76.9442,CCS2|Bharat DC-001,30,Public directory reference
+Karthika Park EV Hub,chargeMOD,Kazhakkoottam / Technopark,"NH66 Bypass, Kazhakkoottam, Thiruvananthapuram 695582",8.5678,76.8732,CCS2,90,Public directory reference
+KSEB Kowdiar Section,KSEB / chargeMOD,Kowdiar,"Pattom–Kowdiar Rd, Pandits Colony Extension, Kowdiar, Thiruvananthapuram 695003",8.5284,76.9606,CCS2|Type 2,30,Public directory reference
+KSEB Murinjapalam — Medical College,KSEB / chargeMOD,Medical College,"Medical College–Kumarapuram Rd, Thiruvananthapuram 695011",8.5228,76.9296,Type 2|Bharat AC-001|CCS2,22,Public directory reference
+Gokulam Grand Turtle — Tata Power,Tata Power EZ Charge,Kovalam,"Beach Road, Kovalam, Thiruvananthapuram 695527",8.3992,76.9788,Type 2,7.4,Public directory reference
